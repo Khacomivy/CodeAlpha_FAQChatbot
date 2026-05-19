@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is a software development company that runs remote internship programs to help students gain hands-on experience in fields like Artificial Intelligence, Web Development, Data Science, and more."
+  },
+  {
+    "question": "How long is the CodeAlpha internship?",
+    "answer": "The CodeAlpha internship runs for one month. For example, the AI internship starts on the 10th of the month and ends on the 10th of the following month."
+  },
+  {
+    "question": "Is the CodeAlpha internship paid?",
+    "answer": "The CodeAlpha internship is an unpaid learning opportunity. Interns receive certificates, a letter of recommendation (based on performance), and placement support instead of a stipend."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "You need to complete at least 2 or 3 tasks out of the 4 tasks listed in your domain to be eligible for the completion certificate. Submitting only one task is considered incomplete."
+  },
+  {
+    "question": "What happens if I only complete one task?",
+    "answer": "If you submit only one task, your internship will be considered incomplete and no certificate will be issued. Always aim to finish at least two tasks."
+  },
+  {
+    "question": "What certificates will I receive?",
+    "answer": "You will receive an Internship Offer Letter at the start, and upon successful completion, a QR-verified Completion Certificate, a Unique ID Certificate, and (based on performance) a Letter of Recommendation."
+  },
+  {
+    "question": "How do I submit my completed tasks?",
+    "answer": "A submission form will be shared in your WhatsApp group. Submit each completed task through that form, following the instructions inside the form carefully."
+  },
+  {
+    "question": "What should I name my GitHub repository?",
+    "answer": "Each repository must be named in the format CodeAlpha_ProjectName, for example CodeAlpha_LanguageTranslator or CodeAlpha_FAQChatbot."
+  },
+  {
+    "question": "Do I need to post on LinkedIn?",
+    "answer": "Yes. You must share your internship status on LinkedIn and tag @CodeAlpha. For each completed project, you should also post a short video explaining the project along with the GitHub repository link."
+  },
+  {
+    "question": "What are the AI internship tasks?",
+    "answer": "The four AI tasks are: 1) Language Translation Tool, 2) Chatbot for FAQs, 3) Music Generation with AI, and 4) Object Detection and Tracking. You must complete at least 2 or 3 of them."
+  },
+  {
+    "question": "What is the Language Translation Tool task?",
+    "answer": "You build a user interface where a user can enter text, select source and target languages, and get the translation using a translation API. Optional features include a copy button or text-to-speech."
+  },
+  {
+    "question": "What is the FAQ Chatbot task?",
+    "answer": "You collect a set of FAQs, preprocess the text with NLP libraries like NLTK or spaCy, and use techniques like cosine similarity to match user questions with the closest FAQ and return the best answer."
+  },
+  {
+    "question": "What is the Music Generation task?",
+    "answer": "You collect MIDI music data, preprocess it into note sequences, and build a deep learning model (such as an LSTM or GAN) to learn music patterns and generate new music as MIDI files."
+  },
+  {
+    "question": "What is the Object Detection and Tracking task?",
+    "answer": "You set up a video input using OpenCV, run a pre-trained model like YOLO or Faster R-CNN to detect objects, draw bounding boxes, and apply a tracker like SORT or Deep SORT to follow them across frames."
+  },
+  {
+    "question": "What are the perks of the internship?",
+    "answer": "Perks include an Internship Offer Letter, a QR-verified Completion Certificate, a Unique ID Certificate, a Letter of Recommendation (based on performance), Job/Placement Support, and Resume Building Support."
+  },
+  {
+    "question": "How can I contact CodeAlpha?",
+    "answer": "You can reach CodeAlpha via their website www.codealpha.tech, WhatsApp at +91 9336576683, or email at services@codealpha.tech and services.codealpha@gmail.com."
+  },
+  {
+    "question": "Is this internship remote?",
+    "answer": "Yes, the CodeAlpha internship is fully remote. You complete the tasks from anywhere and submit them online."
+  },
+  {
+    "question": "Will I get a Letter of Recommendation?",
+    "answer": "A Letter of Recommendation is awarded based on your performance during the internship — the quality of your work, your communication, and your overall participation."
+  },
+  {
+    "question": "Can I get placement support after the internship?",
+    "answer": "Yes, CodeAlpha offers Job Opportunities and Placement Support as part of the internship perks, helping interns connect with relevant opportunities after completion."
+  },
+  {
+    "question": "What programming languages or tools do I need?",
+    "answer": "Most AI tasks are built using Python and free open-source libraries. You'll also need GitHub for code submission and LinkedIn for sharing your project videos."
+  },
+  {
+    "question": "Do I need prior AI experience?",
+    "answer": "No prior AI experience is required. The internship is designed as a learning opportunity, with hands-on tasks that help you build real skills as you go."
+  },
+  {
+    "question": "What if I miss the deadline?",
+    "answer": "Try your best to complete your tasks within the one-month internship window. If you face unavoidable issues, contact CodeAlpha through email or their WhatsApp number as early as possible."
+  }
+]
